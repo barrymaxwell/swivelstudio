@@ -1,13 +1,14 @@
 import Image from "next/image";
 import { Header, Footer } from "@/components/chrome";
 import { clients } from "@/lib/work";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata = {
+export const metadata = pageMeta({
   title: "About",
-  alternates: { canonical: "/about" },
+  path: "/about",
   description:
     "Robin Maxwell is a graphic designer and art director in Seattle — brand identity, event branding, print and digital, for over twenty years.",
-};
+});
 
 const sections = [
   {

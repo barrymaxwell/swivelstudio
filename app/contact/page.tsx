@@ -1,12 +1,13 @@
 import { Header, Footer } from "@/components/chrome";
 import { CopyEmail } from "@/components/copy-email";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata = {
+export const metadata = pageMeta({
   title: "Contact",
-  alternates: { canonical: "/contact" },
+  path: "/contact",
   description:
     "Start a project with Robin Maxwell — branding and graphic design, from Seattle.",
-};
+});
 
 const helpful = [
   "What you're making, and who it's for",

@@ -2,6 +2,7 @@ import { Header, Footer } from "@/components/chrome";
 import { Mark, Lockup, Wordmark } from "@/components/logo";
 import { Swatches } from "./swatches";
 import { Downloads } from "./downloads";
+import { projects } from "@/lib/work";
 
 // Internal reference. Unlisted: no nav link, not in the sitemap, noindex.
 // Anyone with the URL can see it, and the repo is public. Nothing here is secret.
@@ -116,6 +117,47 @@ export default function Brand() {
               </div>
             ))}
           </dl>
+        </Section>
+
+        <Section
+          id="share"
+          title="Share images"
+          intro="The preview that appears when a page is shared in a message, email, or post. Each is 1200 × 630."
+        >
+          <figure>
+            {/* eslint-disable-next-line @next/next/no-img-element -- a generated route, shown as served */}
+            <img
+              src="/opengraph-image"
+              alt="Swivel Studio share card"
+              width={1200}
+              height={630}
+              className="h-auto w-full rounded-xs border border-rule"
+            />
+            <figcaption className="mt-3 text-mid text-ink-2">
+              Site. Used by Home, Work, About, and Contact. Drawn by <code>app/opengraph-image.tsx</code>.
+            </figcaption>
+          </figure>
+
+          <h3 className={`${eyebrow} mt-12`}>Projects</h3>
+          <p className="mt-2 max-w-[62ch] text-mid text-ink-2">
+            Cropped from each project&rsquo;s hero by <code>scripts/og-images.mjs</code> on every build.
+          </p>
+          <ul className="mt-5 grid gap-6 sm:grid-cols-2 md:grid-cols-3">
+            {projects.map((p) => (
+              <li key={p.slug}>
+                {/* eslint-disable-next-line @next/next/no-img-element -- shown as served, uncompressed */}
+                <img
+                  src={`/og/${p.slug}.jpg`}
+                  alt={`${p.client} share card`}
+                  width={1200}
+                  height={630}
+                  loading="lazy"
+                  className="h-auto w-full rounded-xs border border-rule"
+                />
+                <p className="mt-2 text-mid text-ink-2">{p.client === p.title ? p.title : `${p.client} — ${p.title}`}</p>
+              </li>
+            ))}
+          </ul>
         </Section>
 
         <Section id="voice" title="Voice">

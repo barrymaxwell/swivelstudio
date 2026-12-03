@@ -1,12 +1,13 @@
 import { Header, Footer } from "@/components/chrome";
 import { Archive } from "./archive";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata = {
+export const metadata = pageMeta({
   title: "Work",
-  alternates: { canonical: "/work" },
+  path: "/work",
   description:
     "Every project — brand identity, event branding, annual reports, campaigns and websites for Pacific Crest Savings Bank, Plum Creek, TrueBlue, Concord International School and more.",
-};
+});
 
 export default function Work() {
   return (
