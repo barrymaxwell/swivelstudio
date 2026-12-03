@@ -18,6 +18,7 @@
 
    - The code is at github.com/barrymaxwell/swivelstudio
    - My GitHub username is robinjmax
+   - Sign my changes as Robin Maxwell, 338278683+robinjmax@users.noreply.github.com
    - Put the site in Documents/swivelstudio
 
    Install whatever my Mac needs and sign me in to GitHub.
@@ -28,6 +29,15 @@
    Claude may ask for your Mac password or open GitHub in your browser to sign in. Both are normal.
 
 5. **From now on, open the `swivelstudio` folder** in the Code tab. Not `Documents`.
+
+**Already set up before October 2026?** Your changes show on GitHub without your name. Open the `swivelstudio` folder and paste this once:
+
+```
+Set my git name to Robin Maxwell and my git email to
+338278683+robinjmax@users.noreply.github.com, for all projects on this Mac.
+```
+
+That address is GitHub's private one for your account. Your changes link to you, and your real email stays hidden.
 
 ---
 
